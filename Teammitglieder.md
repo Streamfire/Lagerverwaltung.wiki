@@ -1,4 +1,4 @@
-# Teammitglieder
+# Vorstellung unserer Teammitglieder
 ## Teamchef (Martin)
 * Anleitung des Projektteams
 * Festlegung der Verantwortlichkeiten
