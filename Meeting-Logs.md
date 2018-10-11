@@ -1,6 +1,5 @@
 # 05.10.18 - ab 13:00: Besprechung Einlagerungskonzept
-
-### Anwesende
+## Anwesende
 Martin, Benjamin, Conny, Lukas
 
 ### Behandelte Punkte (grob)
@@ -31,16 +30,12 @@ Martin, Benjamin, Conny, Lukas, Marlene
 - Funktionsweise Pull (Aktualisierung Repositories)
 - Funktionsweise Commit (nur Änderung auf PC)
 - Funktionsweise Push (Finalisierung)
-
-  _
-
+---
 - Erklärung Branches (Master und Dev)
 - Master für stabil
 - Dev für work in progress
 - Erstmal nur in Dev pushen 
-
-  _
-
+---
 - Durchführung eines Test Commits
 - Durchführung eines Reverts (nur in rückwärts chronologischer Folge)
 - Merges passieren, wenn Änderungen durch Pull und Commit akzeptiert werden
