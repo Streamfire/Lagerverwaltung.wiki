@@ -1,16 +1,7 @@
 # 04.10.18 - ab 21:00: Github Einführung
 
 ### Anwesende
-
-Martin
-
-Benjamin
-
-Conny
-
-Lukas
-
-Marlene
+Martin, Benjamin, Conny, Lukas, Marlene
 
 ### Behandelte Punkte (grob)
 - Erklärung Github Prinzip
