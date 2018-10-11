@@ -19,8 +19,7 @@ Martin, Benjamin, Conny, Lukas
 - Mit VirtualBox verschiedene Konfigurationen von PCs testen
 
 # 04.10.18 - ab 21:00: Github Einführung
-
-### Anwesende
+## Anwesende
 Martin, Benjamin, Conny, Lukas, Marlene
 
 ### Behandelte Punkte (grob)
