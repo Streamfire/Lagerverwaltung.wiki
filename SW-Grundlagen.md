@@ -28,25 +28,25 @@
 ## 6. Barrierefreiheit (VL-Folie 8)
 * Farben, Kontraste, Größe
 * Wahrnehmbar, Bedienbar, Verständlich, Robust
-## 7. Grobentwurf/ / Architektur
+## 7. Grobentwurf/ Architektur (VL-Folie 9)
 * Zielplattform
 * IDE
 * Datenbanktyp
 * Client/Server vs Web
 * Model-View-Controller!!!
-## 8. Feinentwurf/ OOD
+## 8. Feinentwurf/ OOD (VL-Folie 10)
 * (parametrisierte/abstrakte) Klasse, Interface, etc.
 * Sichtbarkeit von Attributen etc.
 * Aggregation vs Komposition
 * Vererbung vs Polymorphismus
 * Entwurfsmuster!!! (bsp. Observer-Pattern)
-## 9. Implementierung
+## 9. Implementierung (VL-Folie 11)
 * Die 5 Prinzipien
 * Kommentierung
 * Richtlinien, Code-Konventionen
 * Clean-Code
 * Programmierfehler & Selbstkontrolle
-## 10. Testmethoden
+## 10. Testmethoden (VL-Folie 12)
 * Unit-Tests (manuell vs dynamisch)
 * Strukturtest (Whitebox-Test)
 * Funktionstest (Blackbox-Test)
