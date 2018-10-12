@@ -1,8 +1,9 @@
-# 05.10.18 - ab 13:00: Besprechung Einlagerungskonzept
-## Anwesende
+# Alle Meeting-Logs
+## 05.10.18 - ab 13:00: Besprechung Einlagerungskonzept
+### Anwesende
 > Martin, Benjamin, Conny, Lukas
 
-### Behandelte Punkte (grob)
+#### Behandelte Punkte (grob)
 
 - Nur quaderförmige Pakete
 
@@ -18,11 +19,11 @@
 
 - Mit VirtualBox verschiedene Konfigurationen von PCs testen
 
-# 04.10.18 - ab 21:00: Github Einführung
-## Anwesende
+## 04.10.18 - ab 21:00: Github Einführung
+### Anwesende
 > Martin, Benjamin, Conny, Lukas, Marlene
 
-### Behandelte Punkte (grob)
+#### Behandelte Punkte (grob)
 - Erklärung Github Prinzip
 - Github Arbeitsweise (dezentral) im Vgl. zu SVN (zentral)
 - Besitzt Repositories (Ordner mit Quellcode)
