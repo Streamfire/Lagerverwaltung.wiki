@@ -11,6 +11,8 @@
 
 - Nur 1 Art von Teilen in einem Fach (z.B. nur M9 Edelstahlschrauben)
 
+- Einheitliche Fächergröße in einem Regal
+
 - Vorüberlegung zum Algorithmus zum Einlagern in Fach (z.B. nur Z-Achse drehen)
 
 - Bei vorhandener zusätzlicher Zeit: Chaotisches System
