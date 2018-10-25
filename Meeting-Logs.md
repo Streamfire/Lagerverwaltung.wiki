@@ -1,4 +1,51 @@
 # Alle Meeting-Logs
+## 22.10.18 - ab ~15:30: Oberfläche, DB, Konkretere Ideen zu Funktionen
+### Anwesende
+> Martin, Benjamin, Lukas
+
+#### Behandelte Punkte (grob)
+
+- Brauchen Anbindung an Datenbank vor weiteren Schritten
+
+- Einzelne Pakete nicht als Objekt
+
+- Optimaler Lagerauslastungsalgorithmus gibt an wie viele Pakete maximal in Fach passen
+
+- Eine Art von Paket in Fach (exakte Maße)
+
+- Wenn Paket bspw. andere Menge, aber selbe Abmaße hat wie in deinem Fach gelagerte Teile -> trotzdem anderes Fach
+
+- Lager verwalten: 
+
+                   1. Lager als Reiter darunter Expandable Panels für Regale
+                   2. Toolbar mit Funktionen
+                   3. Aufklappbares Panel für Fächer mit Informationen über Teile in Beschreibung
+                   4. Aufklappbare Zusatzinformationen
+                   5. Gesamtes Lager aus DB beim Aufrufen der Funktion laden
+
+- Liste von Teilen, wo Maße schon eingelagerter Pakete vorhanden sind
+
+- Dynamische Liste mit Haltbarkeiten für ein jeweiliges Lagerfach
+
+- Eigene Datenbank für Pakete (Fremdschlüssel zu Artikeln)
+
+- Farbcodes für Auslastung von Lagerfach in Lagerfächeransicht
+
+- Artikel = Teile
+
+- Datenbanken für: 
+
+                   1. Lager
+                   2. Regale
+                   3. Historie
+                   4- Artikel
+                   5. Pakete
+                   6. Benutzer
+
+- Historie: Beschreibung, Zeitstempel; Überlaufende (alte) Einträge werden aus Historie rausgeschoben (gelöscht)
+
+- Suche: Seperate Felder für verschiedene Suchkriterien (Name, Menge, Preis, etc.; optional: speicherbare Filteroptionen)
+
 ## 05.10.18 - ab 13:00: Besprechung Einlagerungskonzept
 ### Anwesende
 > Martin, Benjamin, Conny, Lukas
