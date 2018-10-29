@@ -16,11 +16,11 @@
 
 - Datenbank betreffendes:
 
-                   - Für Lager, Regal, Regalfach einen Namen
-                   - Regalfach: Speicherung als 580912, Ausgabe als R58-S09-Z12 (Regal-Spalte-Zeile)
-                   - Regalfächer beim Erstellen/Hinzufügen von Regal gleich mit in DB speichern
-                   - Für nicht verbundene Pakete (keinem Fach zugeordnet) -> alle Fremdschlüssel auf NULL
-                   - Kein "gelagert" Feld (siehe vorheriger Punkt), Aktualisierung im Pflichtenheft nötig
+          - Für Lager, Regal, Regalfach einen Namen
+          - Regalfach: Speicherung als 580912, Ausgabe als R58-S09-Z12 (Regal-Spalte-Zeile)
+          - Regalfächer beim Erstellen/Hinzufügen von Regal gleich mit in DB speichern
+          - Für nicht verbundene Pakete (keinem Fach zugeordnet) -> alle Fremdschlüssel auf NULL
+          - Kein "gelagert" Feld (siehe vorheriger Punkt), Aktualisierung im Pflichtenheft nötig
 
 - Programmieraufgaben:
 
