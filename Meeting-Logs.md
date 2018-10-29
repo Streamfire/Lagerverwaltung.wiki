@@ -1,9 +1,60 @@
 # Alle Meeting-Logs
+
+## 29.10.18 - 15:30 ... 17:00: Zu Programmierendes, Datenbank
+### Anwesende
+> Martin, Benjamin, Lukas, Conny
+
+### Behandelte Punkte
+
+- Klärung einiger Begriffe aus Pflichtenheft
+
+- Pflichtenheft: Regalbestand, Lagerfachbestand, etc. -> größere Zahlen oder Zusatz, dass Zahlen auf jedes Lager seperat zutreffen
+
+- Optional: Benutzerverwaltung (Rechteverwaltung als String/Bitmaske)
+
+- Christian: Rechteverwaltung Parser + Testen
+
+- Datenbank betreffendes:
+
+                   - Für Lager, Regal, Regalfach einen Namen
+                   - Regalfach: Speicherung als 580912, Ausgabe als R58-S09-Z12 (Regal-Spalte-Zeile)
+                   - Regalfächer beim Erstellen/Hinzufügen von Regal gleich mit in DB speichern
+                   - Für nicht verbundene Pakete (keinem Fach zugeordnet) -> alle Fremdschlüssel auf NULL
+                   - Kein "gelagert" Feld (siehe vorheriger Punkt), Aktualisierung im Pflichtenheft nötig
+
+- Programmieraufgaben:
+
+          Datenstruktur:
+                             - Lager
+                             - Regal
+                             - Slots
+                             - Anbindung Datenbank (SQL-Abfragen: Conny)
+
+          GUI:
+                             - Suche (Verwaltung, Historie, Expedition)
+                             - Verwaltung
+                             - Dyn. Erstellen Akkordion-Panels für Lageransicht (Slots, Regale)
+                             - Dyn. Erstellen Zusatzinfopanels (für jeden Slot)
+                             - Historie
+                             - Regaleinsicht
+
+          Funktionen:
+                             - Suche (Verwaltung, Historie, Expedition [wenn möglich Zusammenschluss]; lazy loading)
+                             - Hinzufügen:
+                                                - Lager
+                                                - Regal
+                                                - (Slots)
+                             - Entfernen:
+                                                - Lager
+                                                - Regal
+                             - Wareneingang
+                             - Warenausgang
+
 ## 22.10.18 - ab ~15:30: Oberfläche, DB, Konkretere Ideen zu Funktionen
 ### Anwesende
 > Martin, Benjamin, Lukas
 
-#### Behandelte Punkte (grob)
+#### Behandelte Punkte
 
 - Brauchen Anbindung an Datenbank vor weiteren Schritten
 
@@ -17,11 +68,11 @@
 
 - Lager verwalten: 
 
-                   1. Lager als Reiter darunter Expandable Panels für Regale
-                   2. Toolbar mit Funktionen
-                   3. Aufklappbares Panel für Fächer mit Informationen über Teile in Beschreibung
-                   4. Aufklappbare Zusatzinformationen
-                   5. Gesamtes Lager aus DB beim Aufrufen der Funktion laden
+                   - Lager als Reiter darunter Expandable Panels für Regale
+                   - Toolbar mit Funktionen
+                   - Aufklappbares Panel für Fächer mit Informationen über Teile in Beschreibung
+                   - Aufklappbare Zusatzinformationen
+                   - Gesamtes Lager aus DB beim Aufrufen der Funktion laden
 
 - Liste von Teilen, wo Maße schon eingelagerter Pakete vorhanden sind
 
@@ -35,12 +86,12 @@
 
 - Datenbanken für: 
 
-                   1. Lager
-                   2. Regale
-                   3. Historie
-                   4- Artikel
-                   5. Pakete
-                   6. Benutzer
+                   - Lager
+                   - Regale
+                   - Historie
+                   - Artikel
+                   - Pakete
+                   - Benutzer
 
 - Historie: Beschreibung, Zeitstempel; Überlaufende (alte) Einträge werden aus Historie rausgeschoben (gelöscht)
 
@@ -50,7 +101,7 @@
 ### Anwesende
 > Martin, Benjamin, Conny, Lukas
 
-#### Behandelte Punkte (grob)
+#### Behandelte Punkte
 
 - Nur quaderförmige Pakete
 
@@ -72,7 +123,8 @@
 ### Anwesende
 > Martin, Benjamin, Conny, Lukas, Marlene
 
-#### Behandelte Punkte (grob)
+#### Behandelte Punkte
+
 - Erklärung Github Prinzip
 - Github Arbeitsweise (dezentral) im Vgl. zu SVN (zentral)
 - Besitzt Repositories (Ordner mit Quellcode)
