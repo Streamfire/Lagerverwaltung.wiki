@@ -1,5 +1,23 @@
 # Alle Meeting-Logs
 
+## 12.11.18 - ~15:30 ... ~17:00: Mini-Besprechung
+### Anwesende
+> Martin, Benjamin, Lukas
+
+### Behandelte Punkte
+
+- Bei Panelen in Verwaltung "Fach x" statt "Paket x"
+
+- Artikeltyp-Verwaltung (hinzufügen, etc.) bei User Stories einfügen
+
+- "hide();" statt "close();" bei Verwaltungsfenster (erledigt)
+
+- Zeile 90 (obsolet) bzw. in Fkt. "Button1_Click" in Dashboard.cs: "Verwaltung.UpdateForm(_lagerliste);" (erledigt)
+
+- Lager-ID-Zähler in Dashboard- und Lagerklasse
+
+- Projekt nochmal angeschaut
+
 ## 29.10.18 - 15:30 ... 17:00: Zu Programmierendes, Datenbank
 ### Anwesende
 > Martin, Benjamin, Lukas, Conny
