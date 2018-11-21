@@ -1,5 +1,27 @@
 # Alle Meeting-Logs
 
+## 19.11.18 - 21:00 ... 21:30: Besprechung
+### Anwesende
+> Martin, Benjamin, Conny, Lukas
+
+### Behandelte Punkte
+
+- Mehr Kommunikation mit Christian
+
+- C# Events (am Beispiel von Historie)
+
+- Datenbank lauffähig (getestet bei Conny, Benjamin, Martin)
+
+- Bei abgeschlossener Aktion werden Einträge der Historie in DB gespeichert
+
+- Evtl. periodisch aktuellsten Stand der DB in SW holen
+
+- Beispieldaten aus Dashboard raus -> Umstellung auf Datenbank
+
+- Grundfunktionen in den nächsten 2-3 Wochen fertigstellen und hoffentlich weitere Funktionen bis zum Ende des Sprints
+
+- Rechtzeitig Aufgaben erledigen; Montag nur für Probleme, Montag nicht Implementation
+
 ## 12.11.18 - ~15:30 ... ~17:00: Mini-Besprechung
 ### Anwesende
 > Martin, Benjamin, Lukas
